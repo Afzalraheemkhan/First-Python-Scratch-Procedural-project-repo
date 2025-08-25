@@ -1,2 +1,50 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+
+
+def is_even():
+    number=int(input("give number"))
+    
+    while number % 2!=0:
+        print("Odd number")
+        number=int(input("give number"))
+    
+    print("even number")
+    
+
+def is_vector():
+    quantity=input("give the physical quantity")
+    while quantity not in ("force","velocity","weight","acceleration"):
+        print("not vector quantity")
+        quantity=input("give the physical quantity")
+    print("vector quantity")
+    
+
+
+def math_proefficiancy():
+    test1=input("Do you know about Even and Odd number")
+    if test1.lower()=="yes":  
+        print("congrats no need for practice")
+    else:
+        print("So bascially even numbers are those numbers which are divisible by 2 and odd are those numbers which are not divisible by 2, so now you can practice with this function")
+        is_even()   
+def phy_proefficiency():
+    test2=input("Do you know about the basics of physics like vector and scalar quantities?")
+    if test2=="yes":
+        print("Congrats no need to practice")
+    else:
+        print("so basically vector are those physical quantities which have directional properties and scalar are those physical quantitie which do not have directional properties,practice with thise function") 
+        is_vector()
+def fvrt_subject():
+    fvrt_sub=input("which subject is ur fvrt?") 
+    if fvrt_sub=="math":
+        math_proefficiancy()
+    elif fvrt_sub=="physics":
+        phy_proefficiency()
+    elif fvrt_sub=="math and physics":
+        math_proefficiancy()
+        phy_proefficiency()
+    else:
+        print("no fvrt subject found in the list")     
+
+
+fvrt_subject()
